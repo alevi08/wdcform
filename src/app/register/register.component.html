@@ -1,0 +1,53 @@
+<div class="dialog-container">
+  <div class="form-container">
+    <!-- Añadí el formulario con (ngSubmit) -->
+    <form (ngSubmit)="submitForm()">
+      <h1>Register</h1>
+
+      <div class="form-grid">
+        <!-- Columna izquierda - Campos del formulario -->
+        <div class="form-fields">
+          <p-inputgroup>
+            <p-inputgroup-addon>
+              <i class="pi pi-user"></i>
+            </p-inputgroup-addon>
+            <input pInputText [(ngModel)]="name" name="name" placeholder="Name" required>
+          </p-inputgroup>
+
+          <p-inputgroup>
+            <p-inputgroup-addon>
+              <i class="pi pi-user"></i>
+            </p-inputgroup-addon>
+            <input pInputText [(ngModel)]="lastname" name="lastname" placeholder="Last Name" required>
+          </p-inputgroup>
+
+          <p-inputgroup>
+            <p-inputgroup-addon>
+              <i class="pi pi-envelope"></i>
+            </p-inputgroup-addon>
+            <input pInputText [(ngModel)]="email" name="email" type="email" placeholder="E-mail" required>
+          </p-inputgroup>
+
+          <p-inputgroup>
+            <p-inputgroup-addon>CC</p-inputgroup-addon>
+            <p-inputnumber [(ngModel)]="CC" name="CC" placeholder="Identity document" required>
+          </p-inputnumber>
+          </p-inputgroup>
+        </div>
+
+        <!-- Columna derecha - Fingerprint -->
+        <div class="fingerprint-section">
+          <div class="fingerprint-container">
+            <i class="pi pi-fingerprint fingerprint-icon"></i>
+            <p class="fingerprint-text">Scan your fingerprint</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Botón de submit movido fuera del form-grid para mejor estructura -->
+      <div class="button-container">
+        <p-button type="submit" label="Save"></p-button>
+      </div>
+    </form>
+  </div>
+</div>
